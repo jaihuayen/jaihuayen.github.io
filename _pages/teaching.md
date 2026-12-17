@@ -9,6 +9,8 @@ nav_order: 6
 
 ## Lecturer
 
+Lecturer of "Missing Value in R" Workshop, University at Buffalo, Buffalo, NY, November 18, 2026
+
 Lecturer of Teaching Assistant Conference at Taipei Medical University, Taiwan, February 26, 2019
 
 Lecturer of Teaching Assistant Conference at National Taiwan University, Taiwan, February 15, 2019
